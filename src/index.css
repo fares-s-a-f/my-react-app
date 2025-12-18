@@ -1,0 +1,33 @@
+@import "tailwindcss";
+nav{
+  background-color: #2C3E50;
+  color: white;
+}
+main{
+  background-color: #1ABC9C;
+  color: white;
+}
+.about{
+  background-color: #1ABC9C;
+  color: white;
+}
+.portfolio{
+  background-color: white;
+}
+
+footer{
+  background-color: #2C3E50;
+  color: white;
+}
+.active{
+  background-color: #1ABC9C;
+  color: white;
+}
+form input:focus{
+  outline: none;
+  border: 2px solid #1ABC9C;
+  
+} 
+form button{
+  background-color: #1ABC9C;
+}
